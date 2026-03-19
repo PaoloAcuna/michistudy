@@ -1,0 +1,14 @@
+{
+  "name": "MichiStudy",
+  "short_name": "MichiStudy",
+  "description": "App universitaria personalizada para Jose 💜",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#69B8E3",
+  "theme_color": "#69B8E3",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
